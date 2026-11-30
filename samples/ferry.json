@@ -1,0 +1,15 @@
+{
+  "exhibit_id": "ferry",
+  "interview": {
+    "interview_id": "H01",
+    "segments": [
+      {"segment_id": "甲", "body": "我 到了"},
+      {"segment_id": "乙", "body": "等 船𠮷"}
+    ]
+  },
+  "plan": [
+    {"section_id": "s2", "title": "候船", "segment_ids": ["乙"]},
+    {"section_id": "s1", "title": "到达", "segment_ids": ["甲"]},
+    {"section_id": "s3", "title": "渡口回声", "segment_ids": ["乙", "甲"]}
+  ]
+}
